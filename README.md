@@ -31,9 +31,6 @@ myanmarNumbers("၂.၄.၂၀၁၀");
 
 ### Convert to Myanmar numerals
 
-The converter writes `၀` (U+1040, Myanmar digit zero), which can look like
-`ဝ` (U+101D, Myanmar letter wa) in some fonts.
-
 ```javascript
 myanmarNumbers(80, "my");
 > "၈၀"
