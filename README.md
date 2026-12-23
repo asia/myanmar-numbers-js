@@ -33,13 +33,13 @@ myanmarNumbers("၂.၄.၂၀၁၀");
 
 ```javascript
 myanmarNumbers(80, "my");
-> "၈ဝ"
+> "၈၀"
 
 myanmarNumbers("52 West Road", "my");
 > "၅၂ West Road"
 
 myanmarNumbers(new Date("April 2, 2010"), "my");
-> "၂.၄.၂ဝ၁ဝ"
+> "၂.၄.၂၀၁၀"
 ```
 
 ### Convert to other numerals
@@ -48,8 +48,10 @@ myanmarNumbers(80, "shan");
 > "႘႐"
 
 myanmarNumbers(80, "pao");
+> "𑛘𑛐"
 
 myanmarNumbers(80, "pwo");
+> "𑛢𑛚"
 ```
 
 ## Node.js
